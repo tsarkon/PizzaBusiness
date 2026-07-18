@@ -1,0 +1,102 @@
+DEBUG SIMULATION
+BEGIN DAY...
+Number of minutes to be simulated: 1440
+Filling employee lists...
+Number of waiters: 0
+Number of cooks: 0
+Number of managers: 0
+There are 0 "oven slots" in the restaurant
+The restaurant's current popularity is: 0
+Total number of potential customers for the day: 20
+The total number of chairs in the restaurant is: 0
+Customer 0 will arrive at: 657
+Customer 1 will arrive at: 1043
+Customer 2 will arrive at: 142
+Customer 3 will arrive at: 1124
+Customer 4 will arrive at: 126
+Customer 5 will arrive at: 302
+Customer 6 will arrive at: 1353
+Customer 7 will arrive at: 659
+Customer 8 will arrive at: 280
+Customer 9 will arrive at: 114
+Customer 10 will arrive at: 1225
+Customer 11 will arrive at: 517
+Customer 12 will arrive at: 802
+Customer 13 will arrive at: 619
+Customer 14 will arrive at: 103
+Customer 15 will arrive at: 218
+Customer 16 will arrive at: 54
+Customer 17 will arrive at: 1049
+Customer 18 will arrive at: 1331
+Customer 19 will arrive at: 1288
+Customer 16 has arrived, but there is no place to sit, so he left.
+Customer 14 has arrived, but there is no place to sit, so he left.
+Customer 9 has arrived, but there is no place to sit, so he left.
+Customer 4 has arrived, but there is no place to sit, so he left.
+Customer 2 has arrived, but there is no place to sit, so he left.
+Customer 15 has arrived, but there is no place to sit, so he left.
+Customer 8 has arrived, but there is no place to sit, so he left.
+Customer 5 has arrived, but there is no place to sit, so he left.
+Customer 11 has arrived, but there is no place to sit, so he left.
+Customer 13 has arrived, but there is no place to sit, so he left.
+Customer 0 has arrived, but there is no place to sit, so he left.
+Customer 7 has arrived, but there is no place to sit, so he left.
+Customer 12 has arrived, but there is no place to sit, so he left.
+Customer 1 has arrived, but there is no place to sit, so he left.
+Customer 17 has arrived, but there is no place to sit, so he left.
+Customer 3 has arrived, but there is no place to sit, so he left.
+Customer 10 has arrived, but there is no place to sit, so he left.
+Customer 19 has arrived, but there is no place to sit, so he left.
+Customer 18 has arrived, but there is no place to sit, so he left.
+Customer 6 has arrived, but there is no place to sit, so he left.
+DEBUG SIMULATION
+BEGIN DAY...
+Number of minutes to be simulated: 1440
+Filling employee lists...
+Number of waiters: 0
+Number of cooks: 0
+Number of managers: 0
+There are 0 "oven slots" in the restaurant
+The restaurant's current popularity is: -20
+Total number of potential customers for the day: 20
+The total number of chairs in the restaurant is: 0
+Customer 0 will arrive at: 1151
+Customer 1 will arrive at: 241
+Customer 2 will arrive at: 1014
+Customer 3 will arrive at: 1133
+Customer 4 will arrive at: 559
+Customer 5 will arrive at: 359
+Customer 6 will arrive at: 194
+Customer 7 will arrive at: 961
+Customer 8 will arrive at: 739
+Customer 9 will arrive at: 138
+Customer 10 will arrive at: 745
+Customer 11 will arrive at: 1180
+Customer 12 will arrive at: 1172
+Customer 13 will arrive at: 83
+Customer 14 will arrive at: 1230
+Customer 15 will arrive at: 490
+Customer 16 will arrive at: 601
+Customer 17 will arrive at: 1087
+Customer 18 will arrive at: 84
+Customer 19 will arrive at: 972
+Customer 13 has arrived, but there is no place to sit, so he left.
+Customer 18 has arrived, but there is no place to sit, so he left.
+Customer 9 has arrived, but there is no place to sit, so he left.
+Customer 6 has arrived, but there is no place to sit, so he left.
+Customer 1 has arrived, but there is no place to sit, so he left.
+Customer 5 has arrived, but there is no place to sit, so he left.
+Customer 15 has arrived, but there is no place to sit, so he left.
+Customer 4 has arrived, but there is no place to sit, so he left.
+Customer 16 has arrived, but there is no place to sit, so he left.
+Customer 8 has arrived, but there is no place to sit, so he left.
+Customer 10 has arrived, but there is no place to sit, so he left.
+Customer 7 has arrived, but there is no place to sit, so he left.
+Customer 19 has arrived, but there is no place to sit, so he left.
+Customer 2 has arrived, but there is no place to sit, so he left.
+Customer 17 has arrived, but there is no place to sit, so he left.
+Customer 3 has arrived, but there is no place to sit, so he left.
+Customer 0 has arrived, but there is no place to sit, so he left.
+Customer 12 has arrived, but there is no place to sit, so he left.
+Customer 11 has arrived, but there is no place to sit, so he left.
+Customer 14 has arrived, but there is no place to sit, so he left.

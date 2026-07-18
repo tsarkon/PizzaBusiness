@@ -1,0 +1,27 @@
+# Pizza Business (Development release!)
+The pizza-restaurant simulation game originally uploaded to Sourceforge back in 2002, but with a twist: this version is a modernized maintenance release to support macOS and Linux. To make this happen, some parts of the code was rewritten to support newer versions of C++ as well as wxWidgets 3.2 instead of the obsoleted wxWindows release.
+
+## Development team (July 2026)
+These days, it is only the project lead (tsarkon) who is the maintainer and man behind the modernization effort. Thus, all questions about the project should be directed at tsarkon.
+
+## Limitations
+Note! This game is a work in progress. **You won't be able to play the game** in its current state because of compatibility issues with the old entities file. For the game to become playable again, the entities loading mechanism needs to be rewritten and the binary-file contents need to be dumped to a plain-text file and then structured into a modern data-file format. The current (preliminary) idea is to move the game data from the current binary entities file to a plain-text JSON file, if everything goes as planned.
+
+## What you can do in this release
+- Launch the application after building it
+- Inspect and interact with the GUI windows and its widgets (dialogs, checkboxes, buttons, etc)
+- Developer perspective: understand the game-code logic and how the GUI library calls are made in a C++ wxWidgets project.
+
+## How to compile this project (standard way):
+Navigate to the 'src' folder in a terminal window. Clean up the old files and then build the game:
+- **make clean**
+- **make**
+
+## Missing features
+- This release does not support loading and saving of game progress.
+- Loading binary data from the 'entities.pbd' file currently does not work. This means you won't be able to play the game in its current state.
+
+Please note: If you want to play the working beta version (1.0-beta9), you currently need to **play the Windows version** available at the old project website:
+- https://sourceforge.net/projects/pizza-business/
+
+Sorry for any inconvenience this will cause, while waiting for the rewrite of the 'entities.pbd' file to happen.
